@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Micro-Certification Service</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#3b82f6',
+                            purple: '#8b5cf6',
+                            dark: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-slate-50 antialiased relative">
+    
+    <!-- Background Blobs -->
+    <div class="blob blob-1 animate-float"></div>
+    <div class="blob blob-2 animate-float-delayed"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="{{ url_for('index') }}" class="flex items-center gap-3 group">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center text-white font-bold text-xl shadow-lg group-hover:scale-105 transition-transform">
+                            E
+                        </div>
+                        <span class="font-bold text-xl tracking-tight hidden sm:block">Micro<span class="text-gradient">Cert</span></span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="{{ url_for('index') }}" class="text-slate-300 hover:text-white transition-colors font-medium">Home</a>
+                    <a href="{{ url_for('courses') }}" class="text-slate-300 hover:text-white transition-colors font-medium">Courses</a>
+                    <a href="{{ url_for('features') }}" class="text-slate-300 hover:text-white transition-colors font-medium">Features</a>
+                    <a href="{{ url_for('about') }}" class="text-slate-300 hover:text-white transition-colors font-medium">About</a>
+                    
+                    <div class="flex items-center space-x-4 ml-6">
+                        <a href="{{ url_for('login') }}" class="text-slate-300 hover:text-white font-medium transition-colors">Login</a>
+                        <a href="{{ url_for('register') }}" class="px-5 py-2.5 rounded-full bg-gradient-primary text-white font-medium hover:shadow-lg hover:shadow-brand-purple/30 transition-all transform hover:-translate-y-0.5">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-slate-700">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="{{ url_for('index') }}" class="block px-3 py-3 rounded-md text-base font-medium text-white hover:bg-slate-800">Home</a>
+                <a href="{{ url_for('courses') }}" class="block px-3 py-3 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Courses</a>
+                <a href="{{ url_for('features') }}" class="block px-3 py-3 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">Features</a>
+                <a href="{{ url_for('about') }}" class="block px-3 py-3 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800">About</a>
+                <div class="pt-4 flex flex-col gap-3">
+                    <a href="{{ url_for('login') }}" class="block w-full text-center px-4 py-3 rounded-xl border border-slate-600 text-white font-medium">Login</a>
+                    <a href="{{ url_for('register') }}" class="block w-full text-center px-4 py-3 rounded-xl bg-gradient-primary text-white font-medium">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="min-h-screen pt-20">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass border-t mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-8">
+                <div class="col-span-1 md:col-span-1 text-center md:text-left">
+                    <a href="{{ url_for('index') }}" class="flex items-center gap-3 justify-center md:justify-start mb-6">
+                        <div class="w-8 h-8 rounded-lg bg-gradient-primary flex items-center justify-center text-white font-bold">E</div>
+                        <span class="font-bold text-xl tracking-tight">Micro<span class="text-gradient">Cert</span></span>
+                    </a>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Empowering learners with micro-credentials and cutting-edge courses through a modern, decentralized platform.</p>
+                    <div class="flex space-x-4 justify-center md:justify-start">
+                        <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-300 hover:text-white hover:bg-brand-blue transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-300 hover:text-white hover:bg-brand-purple transition-all"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-300 hover:text-white hover:bg-pink-600 transition-all"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-6">Platform</h3>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a href="{{ url_for('courses') }}" class="hover:text-brand-blue transition-colors">All Courses</a></li>
+                        <li><a href="{{ url_for('features') }}" class="hover:text-brand-blue transition-colors">Features</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Pricing</a></li>
+                        <li><a href="{{ url_for('student_dashboard') }}" class="hover:text-brand-blue transition-colors">Student Hub</a></li>
+                    </ul>
+                </div>
+                
+                <div class="text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-6">Resources</h3>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a href="{{ url_for('about') }}" class="hover:text-brand-blue transition-colors">About Us</a></li>
+                        <li><a href="{{ url_for('contact') }}" class="hover:text-brand-blue transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-6">Newsletter</h3>
+                    <p class="text-slate-400 text-sm mb-4">Subscribe for the latest courses and updates.</p>
+                    <form class="flex flex-col sm:flex-row gap-2">
+                        <input type="email" placeholder="Enter your email" class="bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-brand-purple text-white w-full">
+                        <button type="submit" class="bg-gradient-primary px-4 py-2.5 rounded-lg text-white font-medium text-sm hover:shadow-lg transition-all whitespace-nowrap">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center md:flex md:justify-between md:items-center">
+                <p class="text-slate-500 text-sm">© 2026 MicroCert E-Learning. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 flex gap-4 justify-center text-sm text-slate-500">
+                    <a href="#" class="hover:text-slate-300">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#" class="hover:text-slate-300">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

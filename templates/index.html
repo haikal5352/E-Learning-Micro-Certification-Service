@@ -1,0 +1,457 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="relative pt-20 pb-32 lg:pt-32 overflow-hidden flex items-center min-h-[90vh]">
+    <!-- Decorative element -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-purple/20 rounded-full blur-[100px] -z-10"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+            
+            <!-- Hero Content -->
+            <div class="text-center lg:text-left reveal active">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border-brand-blue/30 text-brand-blue text-sm font-medium mb-8">
+                    <span class="w-2 h-2 rounded-full bg-brand-blue animate-pulse"></span>
+                    Next Generation E-Learning
+                </div>
+                
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
+                    Master Skills with <br/>
+                    <span class="text-gradient">Micro-Certifications</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Accelerate your career with our futuristic, microservice-based learning platform. Interactive courses, real-time quizzes, and instant digital certificates.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="{{ url_for('register') }}" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-primary text-white font-semibold text-lg hover:shadow-[0_0_30px_rgba(139,92,246,0.5)] transition-all transform hover:-translate-y-1 text-center">
+                        Start Learning Free
+                    </a>
+                    <a href="{{ url_for('courses') }}" class="w-full sm:w-auto px-8 py-4 rounded-xl glass border-slate-600 text-white font-semibold text-lg hover:bg-slate-800 transition-all text-center flex items-center justify-center gap-2">
+                        <i class="fas fa-play-circle text-brand-blue"></i> Explore Courses
+                    </a>
+                </div>
+                
+                <div class="mt-12 flex items-center justify-center lg:justify-start gap-6 text-sm text-slate-400">
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Verified Certificates</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Expert Instructors</div>
+                </div>
+            </div>
+            
+            <!-- Hero Image/Abstract Art -->
+            <div class="relative lg:ml-auto reveal active animate-float" style="animation-delay: 0.5s;">
+                <div class="relative w-full max-w-lg mx-auto">
+                    <!-- Glassmorphism Main Element -->
+                    <div class="aspect-square rounded-[2.5rem] glass-card p-2 relative z-20 overflow-hidden border border-white/10 shadow-2xl">
+                        <div class="w-full h-full rounded-[2rem] bg-slate-800/80 relative overflow-hidden flex items-center justify-center">
+                            <!-- Abstract shapes inside -->
+                            <div class="absolute top-10 right-10 w-32 h-32 bg-brand-blue rounded-full mix-blend-screen filter blur-xl opacity-70 animate-pulse"></div>
+                            <div class="absolute bottom-10 left-10 w-40 h-40 bg-brand-purple rounded-full mix-blend-screen filter blur-xl opacity-70 animate-pulse" style="animation-delay: 1s;"></div>
+                            
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1000&auto=format&fit=crop" alt="E-Learning Dashboard" class="object-cover w-full h-full opacity-60 mix-blend-overlay">
+                            
+                            <!-- Floating UI Elements -->
+                            <div class="absolute top-12 -left-6 glass-card px-4 py-3 rounded-xl flex items-center gap-3 z-30 transform -rotate-6 animate-float">
+                                <div class="w-10 h-10 rounded-full bg-green-500/20 flex items-center justify-center text-green-400"><i class="fas fa-check"></i></div>
+                                <div>
+                                    <p class="text-xs text-slate-300">Course Completed</p>
+                                    <p class="text-sm font-bold text-white">Python Basics</p>
+                                </div>
+                            </div>
+                            
+                            <div class="absolute bottom-16 -right-8 glass-card px-4 py-3 rounded-xl flex items-center gap-3 z-30 transform rotate-3 animate-float-delayed">
+                                <div class="w-10 h-10 rounded-full bg-brand-blue/20 flex items-center justify-center text-brand-blue"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <p class="text-xs text-slate-300">Certificate Issued</p>
+                                    <p class="text-sm font-bold text-white">Micro-Credentials</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Statistics Section -->
+<section class="py-10 relative z-20 -mt-10 mb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-card rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-8 reveal">
+            <div class="text-center">
+                <h3 class="text-4xl font-bold text-white mb-2">10K<span class="text-brand-blue">+</span></h3>
+                <p class="text-slate-400 text-sm font-medium">Active Students</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-4xl font-bold text-white mb-2">500<span class="text-brand-purple">+</span></h3>
+                <p class="text-slate-400 text-sm font-medium">Premium Courses</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-4xl font-bold text-white mb-2">50<span class="text-brand-blue">+</span></h3>
+                <p class="text-slate-400 text-sm font-medium">Expert Instructors</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-4xl font-bold text-white mb-2">95<span class="text-brand-purple">%</span></h3>
+                <p class="text-slate-400 text-sm font-medium">Completion Rate</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+            <h2 class="text-brand-blue font-semibold tracking-wide uppercase text-sm mb-3">Platform Features</h2>
+            <h3 class="text-3xl md:text-5xl font-bold text-white">Why Choose <span class="text-gradient">MicroCert</span></h3>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="glass-card p-8 rounded-2xl reveal hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-14 h-14 rounded-xl bg-brand-blue/10 flex items-center justify-center text-brand-blue text-2xl mb-6">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-3">Interactive Learning</h4>
+                <p class="text-slate-400 text-sm leading-relaxed">Engage with modern video players, code editors, and interactive materials designed for maximum retention.</p>
+            </div>
+            
+            <!-- Feature 2 -->
+            <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 100ms;">
+                <div class="w-14 h-14 rounded-xl bg-brand-purple/10 flex items-center justify-center text-brand-purple text-2xl mb-6">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-3">Smart Quiz System</h4>
+                <p class="text-slate-400 text-sm leading-relaxed">Automated assessments with AI-driven feedback to ensure you truly understand the concepts.</p>
+            </div>
+            
+            <!-- Feature 3 -->
+            <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+                <div class="w-14 h-14 rounded-xl bg-green-500/10 flex items-center justify-center text-green-400 text-2xl mb-6">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-3">Digital Certificates</h4>
+                <p class="text-slate-400 text-sm leading-relaxed">Instantly receive verifiable blockchain-backed micro-certificates upon completing modules.</p>
+            </div>
+            
+            <!-- Feature 4 -->
+            <div class="glass-card p-8 rounded-2xl reveal">
+                <div class="w-14 h-14 rounded-xl bg-yellow-500/10 flex items-center justify-center text-yellow-400 text-2xl mb-6">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-3">Progress Tracking</h4>
+                <p class="text-slate-400 text-sm leading-relaxed">Visual dashboards to monitor your learning journey, upcoming tasks, and skill growth over time.</p>
+            </div>
+            
+            <!-- Feature 5 -->
+            <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 100ms;">
+                <div class="w-14 h-14 rounded-xl bg-pink-500/10 flex items-center justify-center text-pink-400 text-2xl mb-6">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-3">Microservice Arch</h4>
+                <p class="text-slate-400 text-sm leading-relaxed">Built on a robust, scalable microservice architecture ensuring fast load times and zero downtime.</p>
+            </div>
+            
+            <!-- Feature 6 -->
+            <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+                <div class="w-14 h-14 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-2xl mb-6">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-3">Responsive Dashboard</h4>
+                <p class="text-slate-400 text-sm leading-relaxed">Learn on any device. Our UI adapts perfectly from large desktop monitors to mobile phones.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Course Preview Section -->
+<section class="py-24 bg-slate-900/50 border-y border-white/5 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+            <div>
+                <h2 class="text-brand-blue font-semibold tracking-wide uppercase text-sm mb-3">Featured Learning</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-white">Popular <span class="text-gradient">Courses</span></h3>
+            </div>
+            <a href="{{ url_for('courses') }}" class="mt-4 md:mt-0 text-slate-300 hover:text-white flex items-center gap-2 group transition-colors">
+                View all courses <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform text-brand-blue"></i>
+            </a>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Course Card 1 -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal">
+                <div class="relative h-48 overflow-hidden">
+                    <div class="absolute inset-0 bg-brand-blue/20 group-hover:bg-transparent transition-colors z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Python Course" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 z-20 glass px-3 py-1 rounded-full text-xs font-bold text-white">
+                        $49.99
+                    </div>
+                    <div class="absolute bottom-4 left-4 z-20">
+                        <span class="bg-brand-blue text-white text-xs px-2 py-1 rounded font-medium">Programming</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="flex text-yellow-400 text-xs">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-slate-400 text-xs">(1.2k reviews)</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-brand-blue transition-colors">Advanced Python Microservices</h4>
+                    <p class="text-slate-400 text-sm mb-6 line-clamp-2">Learn to build scalable backend architectures using Python, Flask, and Docker.</p>
+                    
+                    <div class="flex items-center justify-between border-t border-slate-700/50 pt-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center text-xs font-bold text-white">HA</div>
+                            <span class="text-sm text-slate-300">Haikal Aditama</span>
+                        </div>
+                        <div class="text-slate-400 text-sm flex items-center gap-1">
+                            <i class="far fa-clock"></i> 12h 30m
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Card 2 -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal" style="transition-delay: 100ms;">
+                <div class="relative h-48 overflow-hidden">
+                    <div class="absolute inset-0 bg-brand-purple/20 group-hover:bg-transparent transition-colors z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1561736778-92e52a7769ef?q=80&w=800&auto=format&fit=crop" alt="UI/UX Course" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 z-20 glass px-3 py-1 rounded-full text-xs font-bold text-white">
+                        Free
+                    </div>
+                    <div class="absolute bottom-4 left-4 z-20">
+                        <span class="bg-brand-purple text-white text-xs px-2 py-1 rounded font-medium">Design</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="flex text-yellow-400 text-xs">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-slate-400 text-xs">(850 reviews)</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-brand-purple transition-colors">Futuristic UI/UX Design</h4>
+                    <p class="text-slate-400 text-sm mb-6 line-clamp-2">Master glassmorphism, modern gradients, and layout techniques for 2026.</p>
+                    
+                    <div class="flex items-center justify-between border-t border-slate-700/50 pt-4">
+                        <div class="flex items-center gap-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Instructor" class="w-8 h-8 rounded-full">
+                            <span class="text-sm text-slate-300">Sarah Jenkins</span>
+                        </div>
+                        <div class="text-slate-400 text-sm flex items-center gap-1">
+                            <i class="far fa-clock"></i> 8h 15m
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Card 3 -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal" style="transition-delay: 200ms;">
+                <div class="relative h-48 overflow-hidden">
+                    <div class="absolute inset-0 bg-pink-500/20 group-hover:bg-transparent transition-colors z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=800&auto=format&fit=crop" alt="React Course" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 z-20 glass px-3 py-1 rounded-full text-xs font-bold text-white">
+                        $29.99
+                    </div>
+                    <div class="absolute bottom-4 left-4 z-20">
+                        <span class="bg-pink-600 text-white text-xs px-2 py-1 rounded font-medium">Frontend</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="flex text-yellow-400 text-xs">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <span class="text-slate-400 text-xs">(320 reviews)</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-pink-500 transition-colors">React & Tailwind Mastery</h4>
+                    <p class="text-slate-400 text-sm mb-6 line-clamp-2">Build responsive, animated, and lightning-fast frontend applications.</p>
+                    
+                    <div class="flex items-center justify-between border-t border-slate-700/50 pt-4">
+                        <div class="flex items-center gap-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Instructor" class="w-8 h-8 rounded-full">
+                            <span class="text-sm text-slate-300">David Chen</span>
+                        </div>
+                        <div class="text-slate-400 text-sm flex items-center gap-1">
+                            <i class="far fa-clock"></i> 15h 45m
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Dashboard Preview Section -->
+<section class="py-24 relative overflow-hidden">
+    <div class="absolute top-1/2 left-0 w-full h-[500px] bg-gradient-primary opacity-5 transform -skew-y-6 z-0"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-16 reveal">
+            <h2 class="text-brand-purple font-semibold tracking-wide uppercase text-sm mb-3">Intuitive Interfaces</h2>
+            <h3 class="text-3xl md:text-5xl font-bold text-white mb-6">Designed for <span class="text-gradient">Everyone</span></h3>
+            <p class="text-slate-400 max-w-2xl mx-auto">Customized dashboard experiences for students, instructors, and administrators. Everything you need, precisely where you expect it.</p>
+        </div>
+        
+        <div class="relative max-w-5xl mx-auto reveal">
+            <!-- Mockup Frame -->
+            <div class="glass-card rounded-t-xl border-b-0 p-3 flex items-center gap-2">
+                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                <div class="mx-auto text-xs text-slate-400 font-mono">student.microcert.app</div>
+            </div>
+            
+            <!-- Dashboard Image/Mockup -->
+            <div class="bg-slate-900 border border-slate-700 rounded-b-xl overflow-hidden shadow-2xl p-6 relative">
+                
+                <!-- Mockup Content -->
+                <div class="flex flex-col md:flex-row gap-6">
+                    <!-- Sidebar -->
+                    <div class="w-full md:w-48 flex-shrink-0 border-r border-slate-800 pr-4 hidden md:block">
+                        <div class="flex items-center gap-3 mb-8">
+                            <div class="w-8 h-8 rounded-full bg-gradient-primary"></div>
+                            <div class="h-4 w-20 bg-slate-700 rounded"></div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="h-8 w-full bg-brand-blue/20 border border-brand-blue/30 rounded flex items-center px-3 gap-3">
+                                <div class="w-4 h-4 rounded bg-brand-blue"></div>
+                                <div class="h-2 w-16 bg-brand-blue/50 rounded"></div>
+                            </div>
+                            <div class="h-8 w-full bg-slate-800 rounded flex items-center px-3 gap-3">
+                                <div class="w-4 h-4 rounded bg-slate-600"></div>
+                                <div class="h-2 w-20 bg-slate-600 rounded"></div>
+                            </div>
+                            <div class="h-8 w-full bg-slate-800 rounded flex items-center px-3 gap-3">
+                                <div class="w-4 h-4 rounded bg-slate-600"></div>
+                                <div class="h-2 w-12 bg-slate-600 rounded"></div>
+                            </div>
+                            <div class="h-8 w-full bg-slate-800 rounded flex items-center px-3 gap-3">
+                                <div class="w-4 h-4 rounded bg-slate-600"></div>
+                                <div class="h-2 w-24 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Main Area -->
+                    <div class="flex-grow">
+                        <!-- Top Nav -->
+                        <div class="flex justify-between items-center mb-8">
+                            <div>
+                                <div class="h-6 w-48 bg-slate-700 rounded mb-2"></div>
+                                <div class="h-3 w-32 bg-slate-800 rounded"></div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-8 h-8 rounded-full bg-slate-800"></div>
+                                <div class="w-8 h-8 rounded-full bg-slate-700"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Stats Row -->
+                        <div class="grid grid-cols-3 gap-4 mb-8">
+                            <div class="h-24 glass rounded-xl border border-slate-700 p-4">
+                                <div class="h-3 w-20 bg-slate-600 rounded mb-4"></div>
+                                <div class="h-8 w-12 bg-gradient-primary rounded"></div>
+                            </div>
+                            <div class="h-24 glass rounded-xl border border-slate-700 p-4">
+                                <div class="h-3 w-24 bg-slate-600 rounded mb-4"></div>
+                                <div class="h-8 w-16 bg-brand-purple rounded"></div>
+                            </div>
+                            <div class="h-24 glass rounded-xl border border-slate-700 p-4">
+                                <div class="h-3 w-16 bg-slate-600 rounded mb-4"></div>
+                                <div class="h-8 w-10 bg-green-500/50 rounded"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Content Row -->
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="col-span-2 h-48 glass rounded-xl border border-slate-700 p-4">
+                                <div class="h-4 w-32 bg-slate-700 rounded mb-6"></div>
+                                <div class="space-y-3">
+                                    <div class="h-10 w-full bg-slate-800 rounded"></div>
+                                    <div class="h-10 w-full bg-slate-800 rounded"></div>
+                                    <div class="h-10 w-full bg-slate-800 rounded"></div>
+                                </div>
+                            </div>
+                            <div class="col-span-1 h-48 glass rounded-xl border border-slate-700 p-4 flex items-center justify-center">
+                                <div class="w-32 h-32 rounded-full border-8 border-brand-purple border-t-brand-blue flex items-center justify-center">
+                                    <div class="h-6 w-12 bg-slate-600 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Floating Labels -->
+                <div class="absolute -left-4 top-1/3 glass-card px-4 py-2 rounded-lg text-sm font-bold text-white shadow-xl animate-float">Student Dashboard</div>
+                <div class="absolute -right-4 bottom-1/4 glass-card px-4 py-2 rounded-lg text-sm font-bold text-brand-blue shadow-xl animate-float-delayed">Progress Tracking</div>
+            </div>
+            
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="{{ url_for('student_dashboard') }}" class="px-5 py-2 text-sm rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">View Student UI</a>
+                <a href="{{ url_for('instructor_dashboard') }}" class="px-5 py-2 text-sm rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">View Instructor UI</a>
+                <a href="{{ url_for('admin_dashboard') }}" class="px-5 py-2 text-sm rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">View Admin UI</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonial Section -->
+<section class="py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+            <h3 class="text-3xl md:text-5xl font-bold text-white mb-4">What Our <span class="text-gradient">Learners Say</span></h3>
+            <p class="text-slate-400">Join thousands of students who have upgraded their careers.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-2xl reveal">
+                <div class="flex text-yellow-400 mb-6 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-slate-300 italic mb-6 leading-relaxed">"The micro-certification system is genius. I can prove my specific skills to employers immediately without taking 6-month long courses."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-blue/20 flex items-center justify-center font-bold text-brand-blue text-lg">A</div>
+                    <div>
+                        <h5 class="text-white font-bold">Alex Johnson</h5>
+                        <p class="text-slate-400 text-xs">Software Engineer</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 100ms;">
+                <div class="flex text-yellow-400 mb-6 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-slate-300 italic mb-6 leading-relaxed">"The platform's UI is incredibly modern and smooth. Tracking my progress feels like playing a game. Best e-learning experience by far."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-purple/20 flex items-center justify-center font-bold text-brand-purple text-lg">M</div>
+                    <div>
+                        <h5 class="text-white font-bold">Maria Garcia</h5>
+                        <p class="text-slate-400 text-xs">UI/UX Designer</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+                <div class="flex text-yellow-400 mb-6 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="text-slate-300 italic mb-6 leading-relaxed">"As an instructor, the analytics tools provided here are unmatched. I know exactly where my students are struggling."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-pink-500/20 flex items-center justify-center font-bold text-pink-500 text-lg">J</div>
+                    <div>
+                        <h5 class="text-white font-bold">James Wilson</h5>
+                        <p class="text-slate-400 text-xs">Data Science Instructor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

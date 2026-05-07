@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- About Hero -->
+<section class="relative py-24 overflow-hidden">
+    <div class="absolute top-1/2 right-0 -translate-y-1/2 w-[600px] h-[600px] bg-brand-blue/10 rounded-full blur-[80px] -z-10"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal active">
+            <h1 class="text-5xl font-bold text-white mb-6">Empowering the Future with <span class="text-gradient">Micro-Credentials</span></h1>
+            <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+                We believe that learning should be modular, verifiable, and directly aligned with industry needs. MicroCert was built to bridge the gap between education and employment through blockchain-backed microservices.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Vision & Mission -->
+<section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="glass-card p-10 rounded-2xl reveal">
+                <div class="w-14 h-14 rounded-xl bg-brand-blue/10 flex items-center justify-center text-brand-blue text-2xl mb-6">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Our Vision</h3>
+                <p class="text-slate-400 leading-relaxed">
+                    To create a global, decentralized ecosystem where specific skills are instantly verifiable and recognized by employers worldwide, eliminating the need for traditional, lengthy degrees for tech-focused roles.
+                </p>
+            </div>
+            <div class="glass-card p-10 rounded-2xl reveal" style="transition-delay: 100ms;">
+                <div class="w-14 h-14 rounded-xl bg-brand-purple/10 flex items-center justify-center text-brand-purple text-2xl mb-6">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Our Mission</h3>
+                <p class="text-slate-400 leading-relaxed">
+                    To deliver highly targeted, interactive micro-courses powered by AI and microservice architectures, ensuring that learners acquire precise skills and immediate proof of mastery.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-bold text-white mb-16">Meet the <span class="text-gradient">Founders</span></h2>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-2xl reveal group">
+                <div class="w-32 h-32 mx-auto rounded-full bg-gradient-primary p-1 mb-6 transform group-hover:scale-110 transition-transform">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="CEO" class="w-full h-full rounded-full object-cover">
+                </div>
+                <h4 class="text-xl font-bold text-white">David Chen</h4>
+                <p class="text-brand-blue mb-4 text-sm font-medium">CEO & Founder</p>
+                <p class="text-slate-400 text-sm">Ex-Google Engineer with a passion for decentralizing education.</p>
+            </div>
+            
+            <div class="glass-card p-8 rounded-2xl reveal group" style="transition-delay: 100ms;">
+                <div class="w-32 h-32 mx-auto rounded-full bg-gradient-primary p-1 mb-6 transform group-hover:scale-110 transition-transform">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="CTO" class="w-full h-full rounded-full object-cover">
+                </div>
+                <h4 class="text-xl font-bold text-white">Sarah Jenkins</h4>
+                <p class="text-brand-purple mb-4 text-sm font-medium">Chief Technology Officer</p>
+                <p class="text-slate-400 text-sm">Blockchain enthusiast and architect of the MicroCert infrastructure.</p>
+            </div>
+            
+            <div class="glass-card p-8 rounded-2xl reveal group" style="transition-delay: 200ms;">
+                <div class="w-32 h-32 mx-auto rounded-full bg-gradient-primary p-1 mb-6 transform group-hover:scale-110 transition-transform">
+                    <img src="https://randomuser.me/api/portraits/men/86.jpg" alt="Head of Product" class="w-full h-full rounded-full object-cover">
+                </div>
+                <h4 class="text-xl font-bold text-white">Marcus Johnson</h4>
+                <p class="text-pink-500 mb-4 text-sm font-medium">Head of Product</p>
+                <p class="text-slate-400 text-sm">UI/UX maestro dedicated to creating futuristic learning experiences.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
